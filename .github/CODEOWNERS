@@ -1,0 +1,5 @@
+/app/               @gss-mediaplayer-org/app-team
+/gradle/            @gss-mediaplayer-org/gradle-team
+/build.gradle       @gss-mediaplayer-org/gradle-team
+/gradle.properties  @gss-mediaplayer-org/gradle-team
+/.github/           @gss-mediaplayer-org/app-team
